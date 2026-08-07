@@ -8,18 +8,18 @@
 
 ## 📋 MỤC LỤC
 
-1. [🌟 1. Tổng Quan Hệ Thống & Bối Cảnh Đề Tài](#-1-tổng-quan-hệ-thống--bối-cảnh-đề-tài)
-2. [🏗️ 2. Kiến Trúc Hệ Thống & Sơ Đồ Khối (System Architecture)](#️-2-kiến-trúc-hệ-thống--sơ-đồ-khối-system-architecture)
-3. [👥 3. Danh Sách 14 Actors & Ma Trận Phân Quyền (RBAC Matrix)](#-3-danh-sách-14-actors--ma-trận-phân-quyền-rbac-matrix)
-4. [🔄 4. Mô Tả Chi Tiết Quy Trình Vận Hành Các Phân Hệ (Workflow Processes)](#-4-mô-tả-chi-tiết-quy-trình-vận-hành-các-phân-hệ-workflow-processes)
-5. [💎 5. Mô Tả Chi Tiết Tính Năng 11 Phân Hệ ERP & Storefront](#-5-mô-tả-chi-tiết-tính-năng-11-phân-hệ-erp--storefront)
-6. [📐 6. Thuật Toán & Công Thức Toán Học Trong Hệ Thống](#-6-thuật-toán--công-thức-toán-học-trong-hệ-thống)
-7. [🔌 7. Danh Mục RESTful APIs & WebSocket Protocol](#-7-danh-mục-restful-apis--websocket-protocol)
-8. [🧪 8. Bộ Kịch Bản Kiểm Thử Chi Tiết (Comprehensive Test Suite)](#-8-bộ-kịch-bản-kiểm-thử-chi-tiết-comprehensive-test-suite)
-9. [💻 9. Công Nghệ Sử Dụng (Tech Stack)](#-9-công-nghệ-sử-dụng-tech-stack)
-10. [📂 10. Cấu Trúc Thư Mục Dự Án (Project Structure)](#-10-cấu-trúc-thư-mục-dự-án-project-structure)
-11. [🚀 11. Hướng Dẫn Khởi Chạy Hệ Thống (Deployment)](#-11-hướng-dẫn-khởi-chạy-hệ-thống-deployment)
-12. [🔑 12. Danh Sách 14 Tài Khoản Demo Hệ Thống](#-12-danh-sách-14-tài-khoản-demo-hệ-thống)
+1. [1. Tổng Quan Hệ Thống & Bối Cảnh Đề Tài](#-1-tổng-quan-hệ-thống--bối-cảnh-đề-tài)
+2. [2. Kiến Trúc Hệ Thống & Sơ Đồ Khối (System Architecture)](#️-2-kiến-trúc-hệ-thống--sơ-đồ-khối-system-architecture)
+3. [3. Danh Sách 14 Actors & Ma Trận Phân Quyền (RBAC Matrix)](#-3-danh-sách-14-actors--ma-trận-phân-quyền-rbac-matrix)
+4. [4. Mô Tả Chi Tiết Quy Trình Vận Hành Các Phân Hệ (Workflow Processes)](#-4-mô-tả-chi-tiết-quy-trình-vận-hành-các-phân-hệ-workflow-processes)
+5. [5. Mô Tả Chi Tiết Tính Năng 11 Phân Hệ ERP & Storefront](#-5-mô-tả-chi-tiết-tính-năng-11-phân-hệ-erp--storefront)
+6. [6. Thuật Toán & Công Thức Toán Học Trong Hệ Thống](#-6-thuật-toán--công-thức-toán-học-trong-hệ-thống)
+7. [7. Danh Mục RESTful APIs & WebSocket Protocol](#-7-danh-mục-restful-apis--websocket-protocol)
+8. [8. Bộ Kịch Bản Kiểm Thử Chi Tiết (Comprehensive Test Suite)](#-8-bộ-kịch-bản-kiểm-thử-chi-tiết-comprehensive-test-suite)
+9. [9. Công Nghệ Sử Dụng (Tech Stack)](#-9-công-nghệ-sử-dụng-tech-stack)
+10. [10. Cấu Trúc Thư Mục Dự Án (Project Structure)](#-10-cấu-trúc-thư-mục-dự-án-project-structure)
+11. [11. Hướng Dẫn Khởi Chạy Hệ Thống (Deployment)](#-11-hướng-dẫn-khởi-chạy-hệ-thống-deployment)
+12. [12. Danh Sách 14 Tài Khoản Demo Hệ Thống](#-12-danh-sách-14-tài-khoản-demo-hệ-thống)
 
 ---
 
