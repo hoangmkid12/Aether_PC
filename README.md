@@ -43,21 +43,21 @@ Hệ thống thiết kế theo kiến trúc 3 tầng (3-Tier Architecture) hiệ
 
 ```mermaid
 graph TD
-    subgraph Tầng Trình Biểu (Presentation Layer)
+    subgraph "Tầng Trình Biểu (Presentation Layer)"
         UI1[E-Commerce Storefront / AI PC Builder]
         UI2[Sales POS / Thu Ngân]
         UI3[Admin ERP Dashboard 11 Phân Hệ]
         UI4[Supplier Portal Cổng Báo Giá]
     end
 
-    subgraph Tầng Xử Lý Nghiệp Vụ (Application / Backend Layer)
+    subgraph "Tầng Xử Lý Nghiệp Vụ (Application / Backend Layer)"
         API[Express.js RESTful API Server]
         WS[WebSocket Server /ws/cskh]
         AI[Google Gemini AI Engine & Knowledge Base]
         SCH[Order & Stock Scheduler]
     end
 
-    subgraph Tầng Dữ Liệu & Tích Hợp (Data & Integration Layer)
+    subgraph "Tầng Dữ Liệu & Tích Hợp (Data & Integration Layer)"
         DB[(PostgreSQL Database)]
         ORM[Prisma ORM Client v6.19.3]
         SMTP[Nodemailer SMTP Gmail Service]
