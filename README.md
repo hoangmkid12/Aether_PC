@@ -1,8 +1,8 @@
-# Xây Dựng Hệ Thống Quản Trị Doanh Nghiệp (ERP) Thông Minh Tích Hợp Trí Tuệ Nhân Tạo (AI) Và WebSocket Realtime Trong Quản Lý Và Lắp Ráp Máy Tính
+# Xây Dựng Hệ Thống Quản Trị Doanh Nghiệp (ERP) Thông Minh Tích Hợp Trí Tuệ Nhân Tạo (AI) Trong Quản Lý Và Lắp Ráp Máy Tính
 
 > **Dự án Khóa Luận Tốt Nghiệp (KLTN) — Trường Đại Học Công Nghiệp TP. Hồ Chí Minh (IUH)**  
 > **Chuyên Ngành**: Hệ Thống Thông Tin — Khoa Công Nghệ Thông Tin  
-> **Tên Đề Tài**: Xây dựng Hệ thống ERP Quản lý Bán lẻ Linh kiện Máy tính kết hợp Website Thương mại Điện tử, Trợ lý AI và Kênh Chat CSKH Realtime bằng WebSocket (**AetherPC ERP & Storefront**).
+> **Tên Đề Tài**: Xây Dựng Hệ Thống Quản Trị Doanh Nghiệp (ERP) Thông Minh Tích Hợp Trí Tuệ Nhân Tạo (AI) Trong Quản Lý Và Lắp Ráp Máy Tính
 
 ---
 
